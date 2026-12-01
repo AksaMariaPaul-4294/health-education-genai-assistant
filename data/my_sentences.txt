@@ -1,0 +1,57 @@
+# My own health-education sentences (Healthcare domain). One sentence per line. Lines starting with # are ignored.
+# Educational statements only: no diagnosis, treatment or prescription claims.
+Pneumonia is an infection that inflames the small air sacs inside one or both lungs.
+When the air sacs fill with fluid or pus, it becomes harder for oxygen to reach the blood.
+Bacteria, viruses and, less often, fungi can all cause pneumonia.
+A cough that brings up mucus is one of the most common signs of a chest infection.
+Some people with pneumonia also have fever, chills and a feeling of tiredness that does not go away.
+Shortness of breath during simple activities such as climbing stairs should be checked by a health professional.
+Young children and older adults are more likely to become seriously ill from pneumonia.
+People with long-term heart or lung conditions may need extra care when they catch a respiratory infection.
+A chest X-ray is a quick imaging test that uses a small amount of radiation to create a picture of the lungs.
+On a chest X-ray, healthy lungs usually look dark because they are filled with air.
+Areas of infection can appear as lighter, cloudy patches on an X-ray image.
+Doctors look at the X-ray together with symptoms, an examination and sometimes blood tests.
+An X-ray image alone cannot tell a person what illness they have.
+Washing hands with soap and water helps to stop many germs from spreading.
+Covering the mouth and nose when coughing protects the people around you.
+Vaccines can lower the chance of getting some types of pneumonia and influenza.
+Smoking damages the natural defences of the lungs and makes infections more likely.
+Breathing in smoke from cooking fires indoors can also irritate the airways over time.
+Drinking enough fluids is important when a person has a fever.
+Rest gives the body time and energy to fight an infection.
+Antibiotics work against bacteria but do not help with infections caused by viruses.
+Taking antibiotics only when a qualified professional advises them helps prevent antibiotic resistance.
+Asthma is a long-term condition in which the airways become narrow and swollen.
+Wheezing is a whistling sound that can happen when air moves through narrowed airways.
+Dust, pollen, cold air and exercise are common triggers that can make asthma symptoms worse.
+An asthma action plan written with a doctor helps a person know what to do on bad days.
+Bronchitis is an inflammation of the tubes that carry air to the lungs.
+Most cases of acute bronchitis get better on their own within a few weeks.
+Tuberculosis is a bacterial infection that usually affects the lungs and spreads through the air.
+A cough that lasts more than two weeks is a reason to see a health worker.
+Clean air at home and at school supports healthy lungs in children.
+Babies who are breastfed often have better protection against some respiratory infections.
+Good nutrition helps the immune system respond to germs.
+Influenza, often called the flu, is a viral infection that can lead to pneumonia in some people.
+Getting a flu vaccine each year is recommended for many groups of people.
+Fast breathing in a young child can be a warning sign that needs prompt medical attention.
+Bluish lips or fingertips can mean the body is not getting enough oxygen.
+A pulse oximeter is a small device that clips on a finger and estimates oxygen levels in the blood.
+Health education helps families notice warning signs early and seek care on time.
+Medical images in teaching materials should be clearly labelled as examples.
+Synthetic images made by computer programs are useful for learning but are not real patient scans.
+Opening windows to let in fresh air can reduce the build-up of germs in a crowded room.
+Wearing a mask in crowded places can lower the spread of respiratory germs during outbreaks.
+People recovering from pneumonia may feel tired for several weeks even after the fever is gone.
+Follow-up visits allow a health professional to check that the lungs are healing.
+The lungs move air in and out about twelve to twenty times a minute in a resting adult.
+The diaphragm is a dome-shaped muscle under the lungs that helps us breathe.
+Tiny hair-like structures in the airways sweep mucus and trapped dust out of the lungs.
+Children should be kept away from tobacco smoke at home and in vehicles.
+Community health workers play an important role in teaching families about childhood pneumonia.
+Reliable health information comes from trusted sources such as government health agencies.
+It is always best to talk to a doctor or nurse before starting or stopping any medicine.
+Learning how the respiratory system works makes it easier to understand common lung illnesses.
+Simple pictures and plain language make health information easier to remember.
+Anyone with chest pain or severe difficulty breathing should get emergency help right away.
