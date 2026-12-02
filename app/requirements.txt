@@ -1,0 +1,8 @@
+torch
+tensorflow>=2.16
+transformers
+diffusers
+accelerate
+gradio
+numpy
+Pillow
