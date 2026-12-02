@@ -1,4 +1,4 @@
-# Hand-written working — VAE reparameterisation step 
+# Hand-written working — VAE reparameterisation step (copy onto paper, sign, scan, attach to report)
 Own numbers: μ₁ = 0.84, μ₂ = 0.02, β = 2.0 (my personal β).
 
 **Given:** μ = (0.84, 0.02), log σ² = (−0.40, 0.20), ε = (0.50, −1.20) drawn from N(0, I)
