@@ -1,18 +1,8 @@
-# Main notebook (Colab already provides torch, tensorflow, transformers, scikit-learn, pandas, matplotlib, scipy, bs4)
 torch
 tensorflow>=2.16
 transformers
 diffusers
 accelerate
-datasets
 gradio
-medmnist>=3.0
-scikit-learn
-scipy
-pandas
-matplotlib
-beautifulsoup4
-requests
-python-docx
-imageio
+numpy
 Pillow
