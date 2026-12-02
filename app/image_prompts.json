@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "seed_text": "A chest X-ray of a healthy person shows",
+    "gpt2_text": "A chest X-ray of a healthy person shows the heart to be beating at high speed",
+    "sd_prompt": "frontal chest X-ray radiograph, A chest X-ray of a healthy person shows the heart to be beating at high speed, grayscale, high detail, medical imaging, educational illustration",
+    "intended_label": 0,
+    "intended_class": "normal"
+  },
+  {
+    "id": 2,
+    "seed_text": "On a chest X-ray, normal lungs look",
+    "gpt2_text": "On a chest X-ray, normal lungs look red or black, but sometimes you'll see deep red or black patches",
+    "sd_prompt": "frontal chest X-ray radiograph, On a chest X-ray, normal lungs look red or black, but sometimes you'll see deep red or black patches, grayscale, high detail, medical imaging, educational illustration",
+    "intended_label": 0,
+    "intended_class": "normal"
+  },
+  {
+    "id": 3,
+    "seed_text": "A chest X-ray of a patient with pneumonia shows",
+    "gpt2_text": "A chest X-ray of a patient with pneumonia shows an enlarged lung and bronchitis",
+    "sd_prompt": "frontal chest X-ray radiograph, A chest X-ray of a patient with pneumonia shows an enlarged lung and bronchitis, grayscale, high detail, medical imaging, educational illustration",
+    "intended_label": 1,
+    "intended_class": "pneumonia"
+  },
+  {
+    "id": 4,
+    "seed_text": "In bacterial pneumonia, the lungs",
+    "gpt2_text": "In bacterial pneumonia, the lungs can break down the air in the lungs",
+    "sd_prompt": "frontal chest X-ray radiograph, In bacterial pneumonia, the lungs can break down the air in the lungs, grayscale, high detail, medical imaging, educational illustration",
+    "intended_label": 1,
+    "intended_class": "pneumonia"
+  },
+  {
+    "id": 5,
+    "seed_text": "When pneumonia affects both lungs, an X-ray",
+    "gpt2_text": "When pneumonia affects both lungs, an X-ray can narrow the area",
+    "sd_prompt": "frontal chest X-ray radiograph, When pneumonia affects both lungs, an X-ray can narrow the area, grayscale, high detail, medical imaging, educational illustration",
+    "intended_label": 1,
+    "intended_class": "pneumonia"
+  }
+]
